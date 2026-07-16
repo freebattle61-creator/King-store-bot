@@ -1,2 +1,0 @@
-# King-store-bot
-ccc
